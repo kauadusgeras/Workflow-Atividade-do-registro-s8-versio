@@ -1,0 +1,24 @@
+name: Logar na sala do futuro
+
+on: Ligar o Pc:
+  push: Commit
+      branches: [ main ]
+
+jobs:
+  gestao_academico:
+    runs-on: ubuntus-latest
+    steps:
+     - name: 1. Ligar o Notebook
+       run: echo "Aperto no botao power do note"
+       
+     - name: 2. Logar Minha conta sed
+       run: echo "inserir meu email e senha academy"
+
+     - name: 3. Abrir o Chrome
+       run: echo "Aperta no icone do Chrome"
+
+     - name: 4. Pesquisa sala do futuro
+       run: echo "Pesquisa na barra de pesquisa do chrome"
+
+     - name: 5. Logar na sala do futuro
+       run: echo "Colocar na sala do futuro seu ra + senha"
